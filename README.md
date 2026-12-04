@@ -23,7 +23,7 @@
 
   <br>
 
-  <!-- Casilla 2: byi -->
+  𝗵𝗼𝘄ㅤ𝗶𝗻𝘁 
   <table align="center">
     <tr>
       <td align="center">
@@ -39,13 +39,12 @@
   </table>
 
   <br>
-
+𝗺𝘆ㅤ𝗱𝗲𝗮𝗿ㅤ𝗳𝗿𝗶𝗲𝗻𝗱𝘀ㅤ(^ω^)
   <table align="center">
     <tr>
       <td align="center">
 
         
-          myㅤdearㅤfriendsㅤ(^ω^)
         
 
         aleㅤㅤmateoㅤㅤ𝗱𝗮𝗺ㅤㅤmatíasㅤㅤcarancitoㅤ
