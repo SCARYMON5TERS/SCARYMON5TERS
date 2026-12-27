@@ -21,7 +21,7 @@ $\color{#afbdd0}{\text{⚚}}$
   
   
   <br>
-$\color{#e7729b}{\text{6te̲e̲n}}$ ㅤㅤ $\color{#43bd95}{\text{14.07}}$ ㅤㅤ $\color{#d2dea4}{\text{estp-t}}$
+$\color{#e7729b}{\text{6teee̲n}}$ ㅤㅤ $\color{#43bd95}{\text{14.07}}$ ㅤㅤ $\color{#d2dea4}{\text{estp-t}}$
  <br> $\color{#d2dea4}{\text{free ㅤ to}}$ ㅤ  $\color{#e7729b}{\text{int}}$
    <br>  $\color{#afbdd0}{\text{⚚}}$
 ‎</div>
