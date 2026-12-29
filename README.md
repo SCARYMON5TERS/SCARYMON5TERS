@@ -34,9 +34,10 @@ $\color{#e7729b}{\text{6teen}}$ ㅤㅤ $\color{#43bd95}{\text{14.07}}$ ㅤㅤ $\
 ‎ ‎
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎
 <p align="center">
-  <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=315n3p6aixrexmiwdauy4p3odnhm&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=de488e&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=315n3p6aixrexmiwdauy4p3odnhm&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=df6e9c&bar_color_cover=false">
+  </a>
+</p>
   </a>
 </p>
   </a>
